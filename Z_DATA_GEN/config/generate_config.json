@@ -1,0 +1,30 @@
+{
+    "P1": {
+        "prompt": "P1_PROMPT",
+        "stage": "generation"
+    },
+    "P2": {
+        "prompt": "P2_PROMPT",
+        "stage": "generation"
+    },
+    "P3": {
+        "prompt": "P3_PROMPT",
+        "stage": "generation"
+    },
+    "P4": {
+        "prompt": "P4_PROMPT",
+        "stage": "example_rewrite"
+    },
+    "P5": {
+        "prompt": "P5_PROMPT",
+        "stage": "rewrite"
+    },
+    "P6": {
+        "prompt": "P6_PROMPT",
+        "stage": "rewrite"
+    },
+    "P7": {
+        "prompt": "P7_PROMPT",
+        "stage": "generation"
+    }
+}

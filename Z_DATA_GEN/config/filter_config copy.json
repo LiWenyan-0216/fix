@@ -1,0 +1,14 @@
+{
+    "P7": {
+        "prompt": "P7_PROMPT",
+        "stage": "single_tool"
+    },
+    "P8": {
+        "prompt": "P8_PROMPT",
+        "stage": "multi_tools"
+    },
+    "P7_1": {
+        "prompt": "P7_PROMPT",
+        "stage": "single_tool"
+    }
+}

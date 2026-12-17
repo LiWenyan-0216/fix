@@ -1,0 +1,11 @@
+{
+    "Qwen3.7-Plus":{"mode": "HONOR_OPENAI", "model":"Qwen3.7-Plus", "url": "https://model-aigw-b.digital.hihonor.com/honor-llm/v1/chat/completions", "headers":{}},
+    "gpt-5.4":{"mode": "HONOR_OPENAI", "model":"gpt-5.4", "url":"https://model-aigw-b.digital.hihonor.com/gpt-5.4/v1/chat/completions"},
+    "ernie-4.5-turbo-128k":{"mode":"HISP","key": "163f6e2ade3547838d6c2b1d294b11ee"},
+    "ernie-speed-pro-128k":{"mode":"HISP","key": "3b0b1c576f644166ac61cb831cf7d392"},
+    "doubao-seed-2.0-lite":{"mode":"HISP","key": "5493bc0e54dc47f99347140f199215f4"},
+    "doubao-seed-2.0-mini":{"mode":"HISP","key": "abc49e3d6dc1470bb0d0a8393cc642bb"},
+    "doubao-seed-2.0-pro":{"mode":"HISP","key": "bd8a5330d0324116b30ae5a7de13da31"},
+    "doubao-seed-2.0-lite-260428":{"mode":"HISP","key": "d2806d6c11794d75a7e3a8900528b7ec"},
+    "deepseek-v4-flash":{"mode":"HISP","key": "7221cae0c1da435c80b06820fd10cad7"}
+}
