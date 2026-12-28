@@ -1,0 +1,16 @@
+<|im_start|>system
+Judge whether the Document meets the requirements based on the Query and the Instruct provided. Note that the answer can only be "yes" or "no".<|im_end|>
+<|im_start|>user
+{% for message in messages %}
+  {% if message['role'] == 'instruct' %}
+    <Instruct>: {{ instruct }}
+  {% elif message['role'] == 'query' %}
+    <Query>: {{ query }}
+  {% elif message['role'] == 'document' %}
+    <Document>: {{ document }}
+  {% endif %}
+{% endfor %}<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
