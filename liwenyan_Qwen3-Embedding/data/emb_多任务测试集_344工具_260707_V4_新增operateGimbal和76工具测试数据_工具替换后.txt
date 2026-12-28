@@ -1,0 +1,6 @@
+user	tools	task_num
+准备拍视频，先让云台向左转 45 度，然后开启相机拍照模式	['gimbal_operate', 'camera']	2
+哎呀，这视频电话聊得我头都大了，先退出。查询一下最近播放过的音乐，关闭正在运行的游戏应用，接着开启手机的NFC功能，设置一下屏幕的显示亮度，从应用市场下载一个办公软件。	['multimodal_dialogue_exit', 'playMusic', 'close_app', 'nfc', 'display_and_brightness', 'download_app']	6
+开启摄像头，看看最近有没有航空公司的促销短信，设置一个明天早上的闹钟	['camera_switch', 'search_message', 'create_alarm']	3
+我打算用云台拍风景，让云台向左转30度，再帮我打开手电筒照亮周边环境。	['gimbal_operate', 'flashlight']	2
+哎呀，我想通过云台看看远处的演唱会情况，让云台先抬头再向右转。打开屏幕自动旋转	['gimbal_operate', 'auto_rotate']	2
