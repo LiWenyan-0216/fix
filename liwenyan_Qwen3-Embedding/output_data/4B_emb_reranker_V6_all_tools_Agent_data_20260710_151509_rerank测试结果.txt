@@ -104,3 +104,27 @@ user	tools	embed_result	embed_score	embed_命中位置	reranked_result	reranked_
 "用户：我想设置一下导航栏隐藏的显示规则
 回复：好的
 用户：导航栏太挡屏幕了，帮我启用导航栏隐藏功能"	['navigation_bar']	['navigation_bar', 'system_navigation', 'notification_and_status_bar_service', 'magic_capsule', 'multi_task', 'status_bar_show', 'smart_cover', 'theme', 'desktop', 'privacy', 'wallpaper', 'hideAppTitle', 'outdoor_mode', 'closeFloatingWindows', '热点数据采集', 'talkback', 'hover_button', 'harassment', 'honor_board', 'system_update']	[0.925960, 0.369190, 0.288250, 0.279320, 0.273960, 0.251680, 0.225500, 0.220170, 0.214020, 0.202210, 0.173120, 0.170250, 0.151770, 0.151500, 0.149220, 0.146830, 0.142060, 0.141260, 0.138810, 0.137400]	1	['navigation_bar', 'system_update', 'magic_capsule', 'wallpaper', 'outdoor_mode', 'honor_board', 'privacy', 'system_navigation', 'smart_cover', 'theme', 'notification_and_status_bar_service', 'multi_task', 'status_bar_show', 'hideAppTitle', 'hover_button', 'desktop', 'closeFloatingWindows', 'talkback', 'harassment', '热点数据采集']	[1.0, 0.000804901123046875, 0.0003380775451660156, 0.0001634359359741211, 3.0219554901123047e-05, 2.300739288330078e-05, 1.817941665649414e-05, 1.043081283569336e-05, 7.092952728271484e-06, 6.4373016357421875e-06, 4.649162292480469e-06, 3.993511199951172e-06, 3.635883331298828e-06, 1.2516975402832031e-06, 4.76837158203125e-07, 1.7881393432617188e-07, 1.1920928955078125e-07, 5.960464477539063e-08, 5.960464477539063e-08, 0.0]	1	
+
+
+
+top_k	total	hit	accuracy
+1	644	577	0.896
+2	644	625	0.9705
+3	644	638	0.9907
+4	644	639	0.9922
+5	644	640	0.9938
+6	644	642	0.9969
+7	644	642	0.9969
+8	644	642	0.9969
+9	644	642	0.9969
+10	644	642	0.9969
+11	644	642	0.9969
+12	644	642	0.9969
+13	644	642	0.9969
+14	644	642	0.9969
+15	644	642	0.9969
+16	644	642	0.9969
+17	644	642	0.9969
+18	644	642	0.9969
+19	644	642	0.9969
+20	644	642	0.9969
