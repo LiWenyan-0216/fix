@@ -41,3 +41,137 @@ top_k	total	hit	accuracy
 18	10969	10955	0.9987
 19	10969	10956	0.9988
 20	10969	10957	0.9989
+
+
+user	tools	task_count	task_num	source	top10_tool_en_names	top10_tool_scores	命中位置
+"用户：帮我点开刚才提到的网易严选应用图标
+回复：好的
+用户：再关闭蚂蚁阿福APP的角标"	['desktop']		1		['desktop', 'notification_and_status_bar_service', 'hover_button', 'app_clone', 'app_manager', 'open_app', 'notification_center', 'aod', 'close_app', 'hideAppTitle', 'status_bar_show', 'honor_connect', 'magic_portal', 'font', 'theme', 'yoyo_news', 'wallpaper', 'app_service', 'magic_capsule', 'identify_food_calories']	[0.857110, 0.274050, 0.268430, 0.237900, 0.227560, 0.226800, 0.223580, 0.210380, 0.207300, 0.195400, 0.193890, 0.190050, 0.183760, 0.175870, 0.172840, 0.168270, 0.163530, 0.162060, 0.162010, 0.156470]	1
+"用户：YOYO能把小红书的角标设置成圆点吗？
+回复：好的
+用户：把小红书关了吧"	['close_app']		1		['close_app', 'open_app', 'close_countup_timer', 'close_countdown_timer', 'tool_exit', 'desktop', 'app_lock', 'app_clone', 'multimodal_dialogue_exit', 'close_schedule', 'search_app', 'uninstall_app', 'app_manager', 'device_operation', 'close_todo', 'close_alarm', 'operateMusic', 'gui_task_terminate', 'closeFloatingWindows', 'download_app']	[0.932320, 0.470270, 0.428850, 0.378390, 0.358090, 0.246530, 0.240630, 0.220280, 0.219290, 0.216820, 0.215530, 0.214000, 0.212250, 0.206900, 0.204370, 0.197600, 0.172370, 0.171820, 0.169260, 0.168760]	1
+"用户：打开荣耀手机的YOYO 许愿池
+回复：好的
+用户：在许愿池里添加一个新愿望"	['wishing_service']		1		['wishing_service', 'send_message', 'meituan-coupon-get-tool', 'yoyo_calendar', 'yoyo_suggestions', 'call', 'open_app', 'wlan', 'wlan_service', 'earthquake_warnings', 'close_app', 'update_app', 'dinner-party-picker-skill', 'honor_oasis_eye_protection_service', 'skill_exit', 'talent_show', 'multimodal_dialogue', '高情商回复', 'honor_id', 'check_in']	[0.921620, 0.187120, 0.184880, 0.161440, 0.159350, 0.150050, 0.142420, 0.139950, 0.138840, 0.134080, 0.130000, 0.129000, 0.126160, 0.122980, 0.122200, 0.118860, 0.117200, 0.115840, 0.113620, 0.113310]	1
+"用户：关闭许愿池的提醒
+回复：好的
+用户：给微信设个应用锁吧"	['app_lock']		1		['app_lock', 'open_app', 'close_app', 'wishing_service', 'honor_connect', 'search_app', 'password', 'magazine_unlock', 'language', 'app_manager', 'harassment', 'app_clone', 'update_app', 'auto_rotate', 'find_device', 'location_service', 'magic_portal', 'magic_capsule', 'digital_balance', 'game_manager']	[0.959320, 0.244770, 0.241530, 0.207150, 0.204790, 0.204260, 0.200230, 0.197150, 0.196200, 0.187600, 0.178620, 0.168380, 0.164610, 0.151400, 0.146500, 0.146280, 0.143460, 0.140830, 0.136390, 0.136320]	1
+"用户：用视频方式和YOYO交流
+回复：好的
+用户：打开和YOYO的语音对话"	['multimodal_dialogue']		1		['assistant', 'open_image_agent_function', 'tool_exit', 'persona_management', 'spoken_practice', 'honor_lens_service', 'open_app', 'ai_creation_service', 'desk_companion', 'multimodal_dialogue', 'translation', 'smart_call', 'baidu-wenku-aippt', 'accessibility_features', 'camera_switch', 'call_shortcut_service', 'vision_mode', 'ble_send_command', 'face_expression', 'qa_task']	[0.742620, 0.339180, 0.312220, 0.266140, 0.225980, 0.204290, 0.199330, 0.180130, 0.168770, 0.167240, 0.160980, 0.157900, 0.147570, 0.140900, 0.136980, 0.135490, 0.133110, 0.128790, 0.126810, 0.125890]	10
+"用户：帮我升级一下第3个游戏类应用
+回复：好的
+用户：在微信内更改来电铃声
+回复：好的
+用户：我要用语音和 YOYO 对话"	['multimodal_dialogue']		1		['assistant', 'open_image_agent_function', 'persona_management', 'tool_exit', 'honor_lens_service', 'spoken_practice', 'qa_task', 'smart_call', 'ai_creation_service', 'baidu-wenku-aippt', 'ble_send_command', 'vision_mode', '高情商回复', 'createVoicePlay', 'skill-vetter', 'call_shortcut_service', 'accessibility_features', 'language', 'open_app', 'desk_companion']	[0.744920, 0.347410, 0.302540, 0.296210, 0.257900, 0.239640, 0.235780, 0.218110, 0.198970, 0.196510, 0.176990, 0.166120, 0.154920, 0.143240, 0.142890, 0.138940, 0.135970, 0.135310, 0.122630, 0.120800]	0
+"用户：帮我打开荣耀平板上的爱兔兔评测工具应用
+回复：好的
+用户：打开手机上第4个卡牌游戏软件"	['open_app']		1		['open_app', 'openCollectCenterByMcp', 'close_app', 'open_task', 'open_countdown_timer', 'open_schedule', 'openFloatingWindows', 'download_app', 'open_countup_timer', 'open_alarm', 'update_app', 'uninstall_app', 'wishing_service', 'app_manager', 'app_clone', 'multimodal_dialogue', 'app_lock', 'openInBrowser', 'search_app', 'launchApp']	[0.907300, 0.406590, 0.350840, 0.294820, 0.287730, 0.273960, 0.267580, 0.266550, 0.252350, 0.238530, 0.230260, 0.213420, 0.198930, 0.189500, 0.181880, 0.179190, 0.172550, 0.154370, 0.137910, 0.118880]	1
+"用户：确认打开墨迹天气的分身
+回复：好的
+用户：打开手机上的汽水音乐软件，我想要听歌"	['open_app']		1		['open_app', 'openCollectCenterByMcp', 'close_app', 'operateMusic', 'app_clone', 'download_app', 'openFloatingWindows', 'open_countdown_timer', 'open_task', 'open_schedule', 'playMusic', 'search_app', 'update_app', 'app_manager', 'open_countup_timer', 'uninstall_app', 'wishing_service', 'open_alarm', 'multimodal_dialogue', 'openInBrowser']	[0.850460, 0.380230, 0.341030, 0.319590, 0.298760, 0.278100, 0.260740, 0.235820, 0.231230, 0.225600, 0.221130, 0.206290, 0.205520, 0.200120, 0.190240, 0.175010, 0.173270, 0.170690, 0.167760, 0.167750]	1
+"用户：关闭抖音精选视频软件
+回复：好的
+用户：再把屏幕上的第5个摄影软件也关了"	['close_app']		1		['close_app', 'close_countup_timer', 'open_app', 'close_countdown_timer', 'tool_exit', 'device_operation', 'app_lock', 'close_alarm', 'multimodal_dialogue_exit', 'close_schedule', 'uninstall_app', 'app_clone', 'search_app', 'operateMusic', 'close_todo', 'app_manager', 'update_app', 'download_app', 'cancel_countup_timer', 'close_ring']	[0.954870, 0.454940, 0.435790, 0.376490, 0.337890, 0.248960, 0.219340, 0.219110, 0.206240, 0.199550, 0.195420, 0.192690, 0.191390, 0.191170, 0.190330, 0.187260, 0.173110, 0.172520, 0.170490, 0.165120]	1
+"用户：在微信读书中把字体调大两个字号
+回复：好的
+用户：把刚浏览的得物购物软件关掉吧"	['close_app']		1		['close_app', 'tool_exit', 'open_app', 'close_countup_timer', 'close_countdown_timer', 'close_schedule', 'multimodal_dialogue_exit', 'app_lock', 'close_todo', 'uninstall_app', 'search_app', 'close_alarm', 'font', 'app_clone', 'gui_task_terminate', 'download_app', 'device_operation', 'closeFloatingWindows', 'operateMusic', 'wishing_service']	[0.888460, 0.421200, 0.418610, 0.401540, 0.356790, 0.292900, 0.258670, 0.232200, 0.216660, 0.214780, 0.185800, 0.177190, 0.175750, 0.173170, 0.171080, 0.169000, 0.167990, 0.165460, 0.164020, 0.162150]	1
+"用户：在应用市场下载第3个财务类软件
+回复：好的
+用户：我想装个驾考宝典APP，帮我从应用官网直接下"	['download_app']		1		['download_app', 'uninstall_app', 'open_app', 'search_app', 'app_clone', 'update_app', 'skill-vetter', 'close_app', 'open_countdown_timer', 'close_ring', 'migrate', 'create_countdown_timer', 'app_lock', 'navigation-skill', 'create_alarm', 'delay_ring', 'multimodal_dialogue', 'usb_debug', 'magic_portal', 'create_todo']	[0.968640, 0.325040, 0.324570, 0.242730, 0.227190, 0.205740, 0.185920, 0.165810, 0.144290, 0.141980, 0.135660, 0.133160, 0.130570, 0.119650, 0.117460, 0.111150, 0.110150, 0.109240, 0.107940, 0.103640]	1
+"用户：在夸克APP关闭深色模式
+回复：好的
+用户：在UC浏览器帮我下载喜马拉雅听书软件"	['download_app']		1		['download_app', 'search_app', 'open_app', 'app_clone', 'uninstall_app', 'update_app', 'dark_mode', 'close_app', 'gui_task_create', 'skill-vetter', 'create_countdown_timer', 'navigation-skill', 'close_ring', 'open_countdown_timer', 'openInBrowser', 'create_todo', 'usb_debug', 'multimodal_dialogue', 'convert_pdf_to_document', 'app_lock']	[0.933110, 0.308790, 0.305800, 0.234120, 0.226210, 0.165950, 0.154810, 0.151620, 0.140780, 0.131930, 0.129060, 0.117440, 0.114620, 0.114190, 0.109920, 0.107600, 0.106950, 0.104230, 0.103420, 0.101600]	1
+"用户：YOYO卸载列表上第1个社交软件
+回复：好的
+用户：再把Keep也卸载"	['uninstall_app']		1		['uninstall_app', 'download_app', 'delete_task', 'cancel_countup_timer', 'open_app', 'delete_schedule', 'delete_alarm', 'skill-vetter', 'storage', 'update_app', 'close_app', 'migrate', 'app_clone', 'search_app', 'cancel_countdown_timer', 'delete_notification', 'multimodal_dialogue', 'open_countdown_timer', 'language', 'open_countup_timer']	[0.965220, 0.348470, 0.316610, 0.288570, 0.253160, 0.245260, 0.233680, 0.219910, 0.214490, 0.205990, 0.201000, 0.196100, 0.188880, 0.187330, 0.183400, 0.179700, 0.174280, 0.172980, 0.172410, 0.167230]	1
+"用户：打开支付宝的NFC功能
+回复：好的
+用户：可以把狼人杀游戏软件删除了嘛"	['uninstall_app']		1		['uninstall_app', 'delete_task', 'delete_schedule', 'delete_alarm', 'download_app', 'delete_notification', 'storage', 'cancel_countup_timer', 'search_app', 'app_clone', 'open_app', 'deleteRecorder', 'close_app', 'app_manager', 'migrate', 'cancel_countdown_timer', 'skill-vetter', 'update_app', 'removeHarassmentList', 'game_manager']	[0.897280, 0.359050, 0.309000, 0.307030, 0.289220, 0.268000, 0.257950, 0.248720, 0.237780, 0.229850, 0.220520, 0.193200, 0.190750, 0.185730, 0.168640, 0.165520, 0.165260, 0.163420, 0.162620, 0.161940]	1
+"用户：把应用市场所有的体育APP全都升级一下
+回复：好的
+用户：在火狐浏览器升级游戏软件神庙逃亡2"	['update_app']		1		['update_app', 'modify_task', 'updateAlarm', 'system_update', 'self-improvement', 'open_app', 'modify_schedule', 'offsetNumericDeviceStateItemByValue', 'download_app', 'uninstall_app', 'screen_refresh_rate_service', 'wishing_service', 'resume_countdown_timer', 'game_manager', 'migrate', 'pause_countdown_timer', 'close_app', 'app_lock', 'AI 测评笔记36kr-ainotes', 'answer_phone']	[0.957520, 0.346970, 0.270070, 0.261500, 0.252870, 0.251520, 0.189330, 0.186180, 0.184140, 0.171450, 0.154900, 0.154000, 0.140220, 0.138790, 0.137010, 0.135440, 0.135040, 0.134050, 0.129660, 0.126110]	1
+"用户：打开淘宝扫一扫
+回复：好的
+用户：帮我升级一下第2个新闻类应用"	['update_app']		1		['update_app', 'modify_task', 'updateAlarm', 'system_update', 'open_app', 'download_app', 'self-improvement', 'uninstall_app', 'offsetNumericDeviceStateItemByValue', 'modify_schedule', 'search_app', 'wishing_service', 'app_lock', 'close_app', 'screen_refresh_rate_service', 'game_manager', 'migrate', 'skill_exit', 'skill-vetter', 'pause_countdown_timer']	[0.958460, 0.335740, 0.279830, 0.278880, 0.264780, 0.234930, 0.212660, 0.184930, 0.184540, 0.174850, 0.161230, 0.157880, 0.150630, 0.148060, 0.146140, 0.139360, 0.138260, 0.127170, 0.125450, 0.124340]	1
+"用户：可以在智慧搜索中帮我找到芒果TV嘛
+回复：好的
+用户：再搜下豆包"	['search_app']		1		['search_app', 'playVideo', 'gui_task_create', '聚合搜索助手', 'playMusic', 'download_app', 'app_clone', 'find_available_app_for_query', 'query_group_buy', 'find_phone', 'research_analysis_router', 'open_app', 'app_manager', 'uninstall_app', 'skill-vetter', 'update_app', 'desktop', 'image_search_commodity', 'search_message', 'game_manager']	[0.910860, 0.412060, 0.404730, 0.400080, 0.267540, 0.237480, 0.218820, 0.206320, 0.203530, 0.171990, 0.170890, 0.169270, 0.161820, 0.154580, 0.149460, 0.149320, 0.144880, 0.143760, 0.141910, 0.139870]	1
+"用户：设置腾讯视频的语言为英语
+回复：好的
+用户：在桌面下拉中搜索盛世天下这个游戏APP"	['search_app']		1		['search_app', 'desktop', 'download_app', 'playVideo', '聚合搜索助手', 'app_clone', 'open_app', 'find_available_app_for_query', 'playMusic', 'gui_task_create', 'desk_companion', 'app_manager', 'find_phone', 'uninstall_app', 'setHomeLayout', 'search_message', 'language', 'app_lock', 'hover_button', 'app_service']	[0.828840, 0.414080, 0.313590, 0.272090, 0.266310, 0.253750, 0.228090, 0.206330, 0.174470, 0.174460, 0.170950, 0.169810, 0.167810, 0.165170, 0.154390, 0.141200, 0.138130, 0.134530, 0.133500, 0.129630]	1
+"用户：确认设置QQ的应用分身
+回复：好的
+用户：设置小红书的分身，无需进行二次确认"	['app_clone']		1		['app_clone', 'adjustAppClone', 'app_manager', 'parallel_space', 'app_service', 'search_app', 'download_app', 'desktop', 'clean_dirty', 'open_app', 'flashlight', 'close_app', 'find_available_app_for_query', 'hover_button', 'language', 'multi_task', 'honor_board', 'battery', 'system_update', 'bluetooth']	[0.964030, 0.674330, 0.319880, 0.275720, 0.225990, 0.221960, 0.221240, 0.186270, 0.186130, 0.185800, 0.164980, 0.164120, 0.160960, 0.155450, 0.152160, 0.151960, 0.146010, 0.140800, 0.139420, 0.138620]	1
+"用户：把闲人免进翻译成英文
+回复：好的
+用户：确认设置Soul社交软件的分身"	['app_clone']		1		['app_clone', 'adjustAppClone', 'parallel_space', 'app_manager', 'download_app', 'clean_dirty', 'search_app', 'desktop', 'hover_button', 'flashlight', 'app_service', 'bluetooth', 'honor_board', 'open_app', 'copy_file', 'multi_task', 'search_contact', 'fast_screen_wake_or_sleep', 'close_app', 'multi_window']	[0.920430, 0.742960, 0.242010, 0.201960, 0.178400, 0.174550, 0.171910, 0.161920, 0.149830, 0.145710, 0.141440, 0.137190, 0.136380, 0.135940, 0.135470, 0.129750, 0.123170, 0.122210, 0.120310, 0.118220]	1
+
+
+top_k	total	hit	accuracy
+1	644	600	0.9317
+2	644	634	0.9845
+3	644	636	0.9876
+4	644	636	0.9876
+5	644	639	0.9922
+6	644	639	0.9922
+7	644	639	0.9922
+8	644	639	0.9922
+9	644	640	0.9938
+10	644	642	0.9969
+11	644	642	0.9969
+12	644	642	0.9969
+13	644	642	0.9969
+14	644	642	0.9969
+15	644	642	0.9969
+16	644	642	0.9969
+17	644	642	0.9969
+18	644	642	0.9969
+19	644	642	0.9969
+20	644	642	0.9969
+
+
+user	tools	task_count	task_num	source	top10_tool_en_names	top10_tool_scores	命中位置
+准备拍视频，先让云台向左转 45 度，然后开启相机拍照模式	['gimbal_operate', 'camera']		2		['gimbal_operate', 'camera', 'generateGimbal', 'operateGimbal', 'camera_switch', 'basicGimbal', 'gimbal-skill', 'auto_rotate', 'ble-car', 'gimbal_tracking', 'device_control', 'screen_recorder', 'system_navigation', 'adjust_brightness', 'clean_dirty', 'toggle_auto_brightness', 'search_contact', 'search_message', 'motion_sickness_relief', 'hover_button']	[0.732350, 0.711120, 0.483430, 0.351980, 0.319880, 0.298440, 0.271230, 0.271140, 0.269420, 0.237910, 0.173910, 0.155370, 0.146170, 0.131570, 0.131200, 0.131040, 0.129490, 0.128330, 0.127300, 0.124750]	2
+哎呀，这视频电话聊得我头都大了，先退出。查询一下最近播放过的音乐，关闭正在运行的游戏应用，接着开启手机的NFC功能，设置一下屏幕的显示亮度，从应用市场下载一个办公软件。	['multimodal_dialogue_exit', 'playMusic', 'close_app', 'nfc', 'display_and_brightness', 'download_app']		6		['multimodal_dialogue_exit', 'download_app', 'close_app', 'adjust_brightness', 'nfc', 'tool_exit', 'search_app', 'uninstall_app', 'playMusic', 'open_app', 'hang_up_phone', 'toggle_auto_brightness', 'display_and_brightness', 'close_countup_timer', 'camera_switch', 'flashlight', 'volume', 'operateMusic', 'app_clone', 'close_countdown_timer']	[0.491640, 0.474760, 0.465370, 0.391740, 0.342260, 0.317430, 0.251090, 0.236000, 0.227310, 0.222220, 0.221190, 0.190740, 0.189040, 0.167110, 0.163070, 0.162500, 0.158300, 0.158100, 0.154680, 0.154400]	13
+开启摄像头，看看最近有没有航空公司的促销短信，设置一个明天早上的闹钟	['camera_switch', 'search_message', 'create_alarm']		3		['camera_switch', 'search_message', 'create_alarm', 'createAlarm', 'camera', 'toMessageBlockRulesActivity', 'multimodal_dialogue_exit', 'face_expression', 'check_alarm', 'eyecomfort', 'password', 'delete_message', 'screen_recorder', 'vision_video_generate', 'queryAlarm', 'font', 'operateGimbal', 'multimodal_dialogue', 'scheduled_power_operation', 'open_alarm']	[0.545650, 0.511290, 0.428400, 0.368690, 0.254380, 0.223020, 0.201060, 0.178250, 0.161700, 0.159620, 0.145180, 0.142350, 0.141750, 0.139950, 0.124480, 0.123250, 0.114950, 0.114590, 0.110580, 0.109720]	3
+我打算用云台拍风景，让云台向左转30度，再帮我打开手电筒照亮周边环境。	['gimbal_operate', 'flashlight']		2		['gimbal_operate', 'flashlight', 'generateGimbal', 'operateGimbal', 'camera', 'gimbal-skill', 'ble-car', 'auto_rotate', 'system_navigation', 'basicGimbal', 'scheduled_power_operation', 'adjust_brightness', 'font', 'clean_dirty', 'hover_button', 'device_control', 'hang_up_phone', 'camera_switch', 'search_contact', 'search_message']	[0.717510, 0.711510, 0.436960, 0.327500, 0.316550, 0.311570, 0.297760, 0.284430, 0.215520, 0.211320, 0.198970, 0.190810, 0.178320, 0.177500, 0.159090, 0.154270, 0.152220, 0.149170, 0.147330, 0.136390]	2
+哎呀，我想通过云台看看远处的演唱会情况，让云台先抬头再向右转。打开屏幕自动旋转	['gimbal_operate', 'auto_rotate']		2		['gimbal_operate', 'auto_rotate', 'generateGimbal', 'operateGimbal', 'camera', 'gimbal-skill', 'basicGimbal', 'system_navigation', 'ble-car', 'camera_switch', 'gimbal_tracking', 'clean_dirty', 'hover_button', 'font', 'screen_recorder', 'robotphone_control', 'location_service', 'app_manager', 'motion_sickness_relief', 'system_update']	[0.814730, 0.699710, 0.507830, 0.383390, 0.285350, 0.252490, 0.211550, 0.208390, 0.196300, 0.177520, 0.167610, 0.149470, 0.149280, 0.147410, 0.142800, 0.142280, 0.130310, 0.129350, 0.122380, 0.117220]	2
+我想在手机上测试云台控制，让它逆时针转动60度，下载一个摄影调色的APP学习一下，开启手机的护眼模式保护眼睛	['gimbal_operate', 'download_app', 'eyecomfort']		3		['download_app', 'eyecomfort', 'gimbal_operate', 'generateGimbal', 'robotphone_control', 'gimbal-skill', 'basicGimbal', 'search_app', 'operateGimbal', 'eyecomfort_mode_service', 'ble-car', 'app_clone', 'uninstall_app', 'open_app', 'flashlight', 'gimbal_tracking', 'operateRhythm', 'update_app', 'search_message', 'camera_switch']	[0.597720, 0.460790, 0.365520, 0.275540, 0.274870, 0.238740, 0.228030, 0.216030, 0.202970, 0.197310, 0.154790, 0.141300, 0.134110, 0.123430, 0.119320, 0.114060, 0.112490, 0.108700, 0.108670, 0.108260]	3
+我准备拍个视频，先让云台向左倾斜30度，查一下短信里有没有快递通知，再看看我手机的电量还剩多少，打开手电筒帮我照亮。	['gimbal_operate', 'search_message', 'battery', 'flashlight']		4		['flashlight', 'search_message', 'gimbal_operate', 'battery', 'generateGimbal', 'auto_rotate', 'switchPowerSavingMode', 'ble-car', 'adjust_brightness', 'font', 'camera', 'clean_dirty', 'operateGimbal', 'search_contact', 'hover_button', 'scheduled_power_operation', 'powerConsumptionRanking', 'yoyo_news', 'eyecomfort', 'system_navigation']	[0.618090, 0.560190, 0.547730, 0.514560, 0.391810, 0.278560, 0.256460, 0.244720, 0.237030, 0.229690, 0.228700, 0.228300, 0.220920, 0.213050, 0.205430, 0.201860, 0.200280, 0.197880, 0.191260, 0.183780]	4
+哎呀，视频通话聊得差不多了，先挂断视频通话，帮我打开手电筒找下钥匙。	['multimodal_dialogue_exit', 'flashlight']		2		['multimodal_dialogue_exit', 'flashlight', 'hang_up_phone', 'camera_switch', 'multimodal_dialogue', 'call_shortcut_service', 'tool_exit', 'close_app', 'robotphone_control', 'battery', 'vision_video_generate', 'vision_mode', 'eyecomfort', 'adjust_brightness', 'earthquake_warnings', 'scheduled_power_operation', 'search_message', 'ppt-generator', 'multi_screen', 'sound_and_vibration']	[0.793450, 0.622850, 0.363790, 0.318800, 0.293500, 0.291850, 0.239970, 0.215090, 0.190830, 0.180560, 0.177650, 0.163740, 0.161100, 0.153310, 0.147840, 0.145940, 0.144780, 0.140720, 0.137700, 0.136020]	2
+我要退出这个视频通话，接着帮我查询一下手机的剩余电量。	['multimodal_dialogue_exit', 'battery']		2		['multimodal_dialogue_exit', 'battery', 'hang_up_phone', 'camera_switch', 'switchPowerSavingMode', 'call_shortcut_service', 'tool_exit', 'multimodal_dialogue', 'powerConsumptionRanking', 'close_app', 'search_message', 'robotphone_control', 'multi_window', 'eyecomfort', 'flashlight', 'close_schedule', 'adjust_brightness', 'multi_screen', 'display_and_brightness', 'screen_recorder']	[0.805430, 0.619880, 0.301160, 0.297910, 0.296560, 0.294490, 0.285400, 0.236150, 0.209810, 0.188470, 0.185310, 0.165640, 0.155360, 0.154620, 0.152160, 0.146640, 0.145740, 0.137530, 0.132760, 0.129070]	2
+哎呀，视频通话先挂断，帮我查一下招商银行的客服电话，再看一下短信里有没有关于水电费的通知，把悬浮按钮关掉。	['multimodal_dialogue_exit', 'search_contact', 'search_message', 'hover_button']		4		['multimodal_dialogue_exit', 'hover_button', 'search_message', 'search_contact', 'hang_up_phone', 'eyecomfort', 'camera_switch', 'flashlight', 'battery', 'font', 'bluetooth', 'adjust_brightness', 'clean_dirty', 'call_shortcut_service', 'close_app', 'delete_message', 'camera', 'tool_exit', 'auto_rotate', 'multimodal_dialogue']	[0.605780, 0.572620, 0.533950, 0.457950, 0.274770, 0.251030, 0.247880, 0.219420, 0.208170, 0.206620, 0.195550, 0.189670, 0.179500, 0.175210, 0.168110, 0.167060, 0.165770, 0.161970, 0.152280, 0.151780]	4
+哎呀，视频通话聊完了，赶紧挂断。帮我查下最近短信里有没有快递通知，再看看手机电量还剩多少，接着开启手机的护眼模式，把悬浮按钮打开。	['multimodal_dialogue_exit', 'search_message', 'battery', 'eyecomfort', 'hover_button']		5		['multimodal_dialogue_exit', 'eyecomfort', 'hover_button', 'search_message', 'battery', 'hang_up_phone', 'camera_switch', 'font', 'flashlight', 'clean_dirty', 'eyecomfort_mode_service', 'adjust_brightness', 'bluetooth', 'switchPowerSavingMode', 'multi_window', 'call_shortcut_service', 'system_update', 'close_app', 'yoyo_news', 'search_contact']	[0.597660, 0.537870, 0.531330, 0.525680, 0.498860, 0.260700, 0.254510, 0.239760, 0.234590, 0.223750, 0.199070, 0.198680, 0.195560, 0.187460, 0.182080, 0.179910, 0.177790, 0.175500, 0.169410, 0.167490]	5
+想下载个抖音，下好之后关闭所有正在运行的应用，退出当前的视频通话，再查询下手机WLAN的流量使用情况，帮我把屏幕自动旋转功能打开。	['download_app', 'close_app', 'multimodal_dialogue_exit', 'wlan', 'auto_rotate']		5		['multimodal_dialogue_exit', 'download_app', 'close_app', 'wlan', 'auto_rotate', 'open_app', 'hang_up_phone', 'tool_exit', 'search_app', 'uninstall_app', 'camera_switch', 'getWirelessProjectionTvDeviceList', 'close_countdown_timer', 'app_clone', 'multimodal_dialogue', 'wishing_service', 'app_lock', 'earthquake_warnings', 'gimbal_operate', 'multi_window']	[0.520250, 0.490460, 0.434550, 0.425870, 0.421840, 0.271830, 0.250850, 0.240440, 0.210000, 0.209080, 0.202520, 0.180380, 0.174290, 0.173750, 0.170210, 0.168470, 0.166870, 0.164110, 0.163490, 0.158670]	5
+赶紧挂断这个视频通话，帮我查一下手机剩余电量，打开护眼模式，再把悬浮按钮打开，查一查短信里有没有水电费通知，看看中国电信的客服电话是多少	['multimodal_dialogue_exit', 'battery', 'eyecomfort', 'hover_button', 'search_message', 'search_contact']		6		['multimodal_dialogue_exit', 'search_message', 'eyecomfort', 'hover_button', 'battery', 'search_contact', 'hang_up_phone', 'flashlight', 'font', 'camera_switch', 'clean_dirty', 'adjust_brightness', 'call_shortcut_service', 'switchPowerSavingMode', 'multi_window', 'bluetooth', 'eyecomfort_mode_service', 'auto_rotate', 'scheduled_power_operation', 'yoyo_news']	[0.572180, 0.514850, 0.497380, 0.483330, 0.464690, 0.425560, 0.311640, 0.255400, 0.234840, 0.219440, 0.209820, 0.202100, 0.179370, 0.175190, 0.174580, 0.168530, 0.165280, 0.164680, 0.161750, 0.159780]	6
+我正在和朋友视频，不想聊了，先挂断视频通话。之后查一下手机流量使用情况，再打开护眼模式，把字体调大一些，看看短信中有没有快递通知，设置一下定时关机，时间定在晚上11点。	['multimodal_dialogue_exit', 'mobile_data', 'eyecomfort', 'font', 'search_message', 'scheduled_power_operation']		6		['multimodal_dialogue_exit', 'eyecomfort', 'font', 'search_message', 'scheduled_power_operation', 'mobile_data', 'hang_up_phone', 'battery', 'flashlight', 'camera_switch', 'mobileTrafficQuery', 'close_app', 'adjustFontSize', 'hover_button', 'multi_window', 'yoyo_news', 'multi_screen', 'earthquake_warnings', 'clean_dirty', 'wlan']	[0.557510, 0.484930, 0.479810, 0.430140, 0.392990, 0.317700, 0.267340, 0.243780, 0.238970, 0.236310, 0.218530, 0.199900, 0.193470, 0.189470, 0.174180, 0.164710, 0.161530, 0.160960, 0.155900, 0.155790]	6
+开启云台追随功能，帮我打开微信和爸爸视频通话	['gimbal_tracking', 'multimodal_dialogue']		2		['gimbal_tracking', 'multimodal_dialogue', 'camera_switch', 'multimodal_dialogue_exit', 'express_logistics_query', 'robotphone_control', 'toggle_auto_brightness', 'call_shortcut_service', 'startRecorder', 'triggerStopwatch', 'basicGimbal', 'open_app', 'allow_disturb', 'vision_video_generate', 'gui_task_create', 'create_flight_monitor_task', 'find_phone', 'launchApp', 'open_countdown_timer', 'eye_tracking_smart_sensing_service']	[0.688720, 0.524270, 0.343340, 0.278650, 0.228630, 0.227860, 0.206120, 0.166530, 0.164850, 0.138740, 0.134240, 0.128270, 0.123030, 0.121650, 0.114850, 0.113630, 0.113490, 0.111280, 0.106980, 0.104390]	2
+我打算拍个风景视频，先让云台追随我要拍的景物，之后再帮我打开相机准备拍摄	['gimbal_tracking', 'camera']		2		['gimbal_tracking', 'camera', 'toggle_auto_brightness', 'camera_switch', 'basicGimbal', 'express_logistics_query', 'screen_recorder', 'gimbal_operate', 'vision_edit_image', 'no_disturb', 'magnification', 'robotphone_control', 'dinner-party-picker-skill', 'password', 'device_control', 'adjust_brightness', 'toPhoneBlockRulesActivity', 'carSetMode', 'scheduled_power_operation', 'motion_sickness_relief']	[0.870010, 0.627720, 0.382610, 0.354780, 0.288530, 0.268350, 0.145350, 0.136350, 0.108560, 0.106570, 0.103750, 0.102970, 0.102310, 0.102160, 0.094450, 0.093600, 0.092980, 0.087610, 0.087260, 0.084470]	2
+哎呀，我出去拍照，先开启云台追随功能，再打开相机准备拍摄，对了，结束后帮我把相机关掉。	['gimbal_tracking', 'camera', 'close_app']		3		['gimbal_tracking', 'camera', 'camera_switch', 'basicGimbal', 'toggle_auto_brightness', 'express_logistics_query', 'close_app', 'screen_recorder', 'gimbal_operate', 'scheduled_power_operation', 'gimbal-skill', 'magnification', 'dinner-party-picker-skill', 'device_control', 'no_disturb', 'adjust_brightness', 'open_app', 'password', 'ai_caption', 'capture_screenshot']	[0.787530, 0.725770, 0.360050, 0.344670, 0.295930, 0.193200, 0.169510, 0.160210, 0.134170, 0.128840, 0.119340, 0.118830, 0.106960, 0.106480, 0.102780, 0.102710, 0.100210, 0.099770, 0.096500, 0.092090]	7
+帮我关闭云台追随功能，查一下短信里有没有水电费的缴费提醒，看看中国电信的客服电话是多少。	['gimbal_tracking', 'search_message', 'search_contact']		3		['gimbal_tracking', 'search_message', 'search_contact', 'toggle_auto_brightness', 'camera', 'express_logistics_query', 'delete_message', 'font', 'eyecomfort', 'basicGimbal', 'camera_switch', 'toMessageBlockRulesActivity', 'hover_button', 'adjust_brightness', 'allow_disturb', 'gimbal_operate', 'yoyo_news', 'magic_portal', 'scheduled_power_operation', 'memorySearch']	[0.668070, 0.540350, 0.518030, 0.269040, 0.253290, 0.200690, 0.188270, 0.150180, 0.141030, 0.138580, 0.134450, 0.133640, 0.125890, 0.122310, 0.115710, 0.114110, 0.105560, 0.101540, 0.099700, 0.096820]	3
+我在拍视频，想让云台开启追随功能，查一下手机剩余电量，再打开微信视频跟朋友聊聊，看看短信里有没有快递通知。	['gimbal_tracking', 'battery', 'multimodal_dialogue', 'search_message']		4		['gimbal_tracking', 'battery', 'search_message', 'multimodal_dialogue', 'camera_switch', 'multimodal_dialogue_exit', 'switchPowerSavingMode', 'camera', 'open_app', 'toggle_auto_brightness', 'eyecomfort', 'powerConsumptionRanking', 'adjust_brightness', 'delete_message', 'screen_recorder', 'express_logistics_query', 'flashlight', 'font', 'hover_button', 'identify_food_calories']	[0.572950, 0.494950, 0.455730, 0.363550, 0.295090, 0.259770, 0.239320, 0.236260, 0.172150, 0.170580, 0.166630, 0.142810, 0.141490, 0.137410, 0.137130, 0.134500, 0.127280, 0.124030, 0.118220, 0.112660]	4
+我打算出去拍照，先开启云台追随功能，再打开相机，对了，顺便把屏幕自动旋转功能打开，还要开启护眼模式，帮我把手机亮度调大一些。	['gimbal_tracking', 'camera', 'auto_rotate', 'eyecomfort', 'adjust_brightness']		5		['gimbal_tracking', 'camera', 'toggle_auto_brightness', 'adjust_brightness', 'auto_rotate', 'eyecomfort', 'camera_switch', 'gimbal_operate', 'hover_button', 'font', 'clean_dirty', 'battery', 'scheduled_power_operation', 'yoyo_news', 'system_update', 'multi_window', 'bluetooth', 'app_manager', 'screen_recorder', 'display_and_brightness']	[0.674820, 0.495910, 0.486970, 0.485860, 0.476120, 0.398420, 0.283530, 0.260570, 0.233650, 0.214020, 0.193760, 0.184200, 0.178090, 0.169840, 0.168450, 0.165530, 0.165100, 0.160140, 0.158860, 0.155530]	6
+
+
+top_k	total	hit	accuracy
+1	4425	501	0.1132
+2	4425	2119	0.4789
+3	4425	3349	0.7568
+4	4425	3627	0.8197
+5	4425	3830	0.8655
+6	4425	4021	0.9087
+7	4425	4167	0.9417
+8	4425	4255	0.9616
+9	4425	4289	0.9693
+10	4425	4312	0.9745
+11	4425	4330	0.9785
+12	4425	4340	0.9808
+13	4425	4352	0.9835
+14	4425	4360	0.9853
+15	4425	4362	0.9858
+16	4425	4367	0.9869
+17	4425	4371	0.9878
+18	4425	4373	0.9882
+19	4425	4375	0.9887
+20	4425	4379	0.9896
