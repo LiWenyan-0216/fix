@@ -1,0 +1,75 @@
+[{
+	"index": 0,
+	"entityId": "button.hai_xin_bing_xiang_force_refresh",
+	"friendlyName": "海信冰箱 刷新状态",
+	"state": "unknown",
+	"unit": null,
+	"domain": "button",
+	"deviceName": "海信冰箱",
+	"areaName": "厨房",
+	"manufactureName": "Hisense",
+	"deviceClass": null,
+	"entityCategory": null,
+	"source": "home-assistant",
+	"labels": null,
+	"attributes": {
+		"icon": "mdi:refresh",
+		"friendly_name": "海信冰箱 刷新状态"
+	}
+}, {
+	"index": 1,
+	"entityId": "button.hai_xin_bing_xiang_refresh_token",
+	"friendlyName": "海信冰箱 刷新令牌",
+	"state": "unknown",
+	"unit": null,
+	"domain": "button",
+	"deviceName": "海信冰箱",
+	"areaName": "厨房",
+	"manufactureName": "Hisense",
+	"deviceClass": null,
+	"entityCategory": null,
+	"source": "home-assistant",
+	"labels": null,
+	"attributes": {
+		"icon": "mdi:refresh",
+		"friendly_name": "海信冰箱 刷新令牌"
+	}
+}, {
+	"index": 292,
+	"entityId": "select.wx2000_gong_zuo_zhuang_tai",
+	"friendlyName": "洗碗机 工作状态",
+	"state": "power_off",
+	"unit": null,
+	"domain": "select",
+	"deviceName": "洗碗机",
+	"areaName": "厨房",
+	"manufactureName": "Midea",
+	"deviceClass": null,
+	"entityCategory": null,
+	"options": ["power_off", "power_on", "cancel", "pause", "resume"],
+	"source": "home-assistant",
+	"labels": null,
+	"attributes": {
+		"options": ["power_off", "power_on", "cancel", "pause", "resume"],
+		"friendly_name": "洗碗机 工作状态"
+	}
+}, {
+	"index": 293,
+	"entityId": "select.wx2000_xi_di_mo_shi",
+	"friendlyName": "洗碗机 洗涤模式",
+	"state": "unknown",
+	"unit": null,
+	"domain": "select",
+	"deviceName": "洗碗机",
+	"areaName": "厨房",
+	"manufactureName": "Midea",
+	"deviceClass": null,
+	"entityCategory": null,
+	"options": ["neutral_gear", "auto_wash", "strong_wash", "standard_wash", "eco_wash", "glass_wash", "hour_wash", "fast_wash", "soak_wash", "90min_wash", "self_clean", "fruit_wash", "self_define", "germ", "bowl_wash", "kill_germ", "seafood_wash", "hotpot_wash", "quietnight_wash", "less_wash", "oilnet_wash"],
+	"source": "home-assistant",
+	"labels": null,
+	"attributes": {
+		"options": ["neutral_gear", "auto_wash", "strong_wash", "standard_wash", "eco_wash", "glass_wash", "hour_wash", "fast_wash", "soak_wash", "90min_wash", "self_clean", "fruit_wash", "self_define", "germ", "bowl_wash", "kill_germ", "seafood_wash", "hotpot_wash", "quietnight_wash", "less_wash", "oilnet_wash"],
+		"friendly_name": "洗碗机 洗涤模式"
+	}
+}]
