@@ -1,0 +1,129 @@
+{
+      "train_toolomni_sft_260605_2037":{
+    "file_name": "/opt/nas/s/cloud-llm/lwy/0_ToolOmni/data/260605/train_toolomni_sft_260605_2037.json",
+    "columns": {
+      "prompt": "instruction",
+      "response": "output"
+    }
+  },
+  "reasonrank_sft_multi_perspective_thinks_260413":{
+    "file_name": "/opt/nas/p/liwenyan/0_ReasonRank/data/260413/output_data/reasonrank_sft_multi_perspective_thinks_260413.json",
+    "columns": {
+      "prompt": "instruction",
+      "response": "output",
+      "system": "system"
+    }
+  },
+  "reasonrank_tfrank_sft_multi_perspective_thinks_260413":{
+    "file_name": "/opt/nas/p/liwenyan/0_ReasonRank/data/260413/output_data/reasonrank_tfrank_sft_multi_perspective_thinks_260413.json",
+    "columns": {
+      "prompt": "instruction",
+      "response": "output",
+      "system": "system"
+    }
+  },
+  "reasonrank_tfrank_multi_thinks_final_think_DS_260410_sft":{
+    "file_name": "/opt/nas/p/liwenyan/0_ReasonRank/data/260410/final/reasonrank_tfrank_multi_thinks_final_think_DS_260410_sft.json",
+    "columns": {
+      "prompt": "instruction",
+      "response": "output",
+      "system": "system"
+    }
+  },
+  "reasonrank_sft_data_multi_thinks_final_think_DS_260410_sft":{
+    "file_name": "/opt/nas/p/liwenyan/0_ReasonRank/data/260410/final/reasonrank_sft_data_multi_thinks_final_think_DS_260410_sft.json",
+    "columns": {
+      "prompt": "instruction",
+      "response": "output",
+      "system": "system"
+    }
+  },
+  "train_tfrank_p1p2_multi_thinks_sft_260407":{
+    "file_name": "/opt/nas/p/liwenyan/0_ReasonRank/data/260407-4/train_tfrank_p1p2_multi_thinks_sft_260407.json",
+    "columns": {
+      "prompt": "instruction",
+      "response": "output",
+      "system": "system"
+    }
+  },
+  "reasonrank_sft_data_7B_8B_DS_multi_thinks_sft_260401":{
+    "file_name": "/opt/nas/p/liwenyan/0_ReasonRank/data/260402-2/reasonrank_sft-data_7B_8B_DS_multi_thinks_sft_260401.json",
+    "columns": {
+      "prompt": "instruction",
+      "response": "output",
+      "system": "system"
+    }
+  },
+  "reasonrank_sft_data_multi_thinks_sft_260401":{
+    "file_name": "/opt/nas/p/liwenyan/0_ReasonRank/data/260401-2/merge/output_data/reasonrank_sft-data_multi_thinks_sft_260401.json",
+    "columns": {
+      "prompt": "instruction",
+      "response": "output",
+      "system": "system"
+    }
+  },
+  "reasonrank_sft_data_p2_DeepSeek_V3_final":{
+    "file_name": "/opt/nas/p/liwenyan/0_ReasonRank/data/260401/final/reasonrank_sft-data_p2_DeepSeek_V3_final.json",
+    "columns": {
+      "prompt": "instruction",
+      "response": "output",
+      "system": "system"
+    }
+  },
+  "reasonrank_sft_data_p1_DeepSeek_V3_final":{
+    "file_name": "/opt/nas/p/liwenyan/0_ReasonRank/data/260401/final/reasonrank_sft-data_p1_DeepSeek_V3_final.json",
+    "columns": {
+      "prompt": "instruction",
+      "response": "output",
+      "system": "system"
+    }
+  },
+  "training_data_all_13k_sft_260325":{
+    "file_name": "/opt/nas/p/liwenyan/0_ReasonRank/data/260325-2/training_data_all_13k_sft_260325.json",
+    "columns": {
+      "prompt": "instruction",
+      "response": "output",
+      "system": "system"
+    }
+  },
+  "training_data_all_trans_multi_thinks_sft_260325":{
+    "file_name": "/opt/nas/p/liwenyan/0_ReasonRank/data/260325/output_data/training_data_all_trans_multi_thinks_sft_260325.json",
+    "columns": {
+      "prompt": "instruction",
+      "response": "output",
+      "system": "system"
+    }
+  },
+  "training_data_all_trans_multi_thinks_sft_260324":{
+    "file_name": "/opt/nas/p/liwenyan/0_ReasonRank/data/260324/training_data_all_trans_multi_thinks_sft_260324.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "response": "output",
+      "system": "system"
+    }
+  },
+  "reasonrank_sft_train_混淆20负例_260309_sys_V1":{
+    "file_name": "/opt/nas/p/liwenyan/0_ReasonRank/data/260309/reasonrank_sft_train_混淆20负例_260309_sys_V1.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "response": "output",
+      "system": "system"
+    }
+  },
+  "reasonrank_sft_train_混淆20负例_260309_V1":{
+    "file_name": "/opt/nas/p/liwenyan/0_ReasonRank/data/260309/reasonrank_sft_train_混淆20负例_260309_V1.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "response": "output",
+      "system": "system"
+    }
+  },
+  "reasonrank_sft-data-lwy": {
+    "file_name": "/opt/nas/p/liwenyan/0_ReasonRank/data/reasonrank_data_sft/reasonrank_sft-data.json",
+    "columns": {
+      "prompt": "instruction",
+      "response": "output",
+      "system": "system"
+    }
+  }
+}
