@@ -59,3 +59,4 @@ LiWenyan-0216/fix/smart_home_assistant/项目/0_batch_infer_smart_home_qwen3_5.p
 LiWenyan-0216/fix/smart_home_assistant/项目/sft-qwen3.5-35b-a3b-full-260827-smart_home_V9_P4.sh
 
 ### 6. 训练评估配置是怎样的
+LiWenyan-0216/fix/smart_home_assistant/智能家居编排训练评测配置.md
