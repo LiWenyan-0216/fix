@@ -15,7 +15,7 @@
 
 项目成果：
 1. 累计构建出 1w+ 条训练数据(模型生成与上游提供比例为1:1)，9000+条测试集(包括必过集、基线集等6类测试集)，覆盖 387 个实体定义。
-2. 构建出推理脚本对 Qwen3-4B、Qwen3-8B、Qwen3-30B-A3B-Instruct-2507、Qwen3.5-27B、Qwen3.5-35B-A3B 等模型进行推理评测，结果表明 Qwen3.5-35B-A3B 在未经训练、20候选、不开启思维链时准确率达 73%，放宽解析逻辑后达 81.1%，准确率显著高于其他模型实验。且时延为900ms，虽然开启思维链准确率会提升0.6%，但时延成倍增长。综合准确率与时延考虑后选用 Qwen3.5-35B-A3B 为编排模型基模。
+2. 构建出脚本对 Qwen3-4B、Qwen3-8B、Qwen3-30B-A3B-Instruct-2507、Qwen3.5-27B、Qwen3.5-35B-A3B 等模型进行推理评测，结果表明 Qwen3.5-35B-A3B 在未经训练、20候选、不开启思维链时准确率达 73%，放宽解析逻辑后达 81.1%，准确率显著高于其他模型实验。且时延为900ms，虽然开启思维链准确率会提升0.6%，但时延成倍增长。综合准确率与时延考虑后选用 Qwen3.5-35B-A3B 为编排模型基模。
 3. 迭代和交付编排模型，使用Badcase自动化修复脚本产出数据调整训练测试集，修复率达 70%+。在6类测试集上总体准确率达97%，其中核心测试集达98%~99%+,较基模提升23个百分点，较旧控制模块(原90%)提升7个百分点。
 
 
@@ -48,4 +48,14 @@ emb的测试集(mgrxxx):3800+
 实体不存在(功能不存在+设备不存在)：800+
 
 ### 3. 模型选型都摸底了什么模型，怎么摸底的，都从什么方向摸底
-Qwen3-4B、Qwen3-8B、Qwen3-30B-A3B-Instruct-2507、qwen3.5-27B、Qwen3.5-35B-A3B 等模型
+Qwen3-4B、Qwen3-8B、Qwen3-30B-A3B-Instruct-2507、qwen3.5-27B、Qwen3.5-35B-A3B 等模型，构建出脚本对 Qwen3-4B、Qwen3-8B、Qwen3-30B-A3B-Instruct-2507、Qwen3.5-27B、Qwen3.5-35B-A3B 等模型进行推理评测，结果表明 Qwen3.5-35B-A3B 在未经训练、20候选、不开启思维链时准确率达 73%，放宽解析逻辑后达 81.1%，准确率显著高于其他模型实验。且时延为900ms，虽然开启思维链准确率会提升0.6%，但时延成倍增长。综合准确率与时延考虑后选用 Qwen3.5-35B-A3B 为编排模型基模。
+
+### 4. 训练数据和测试数据都长啥样
+LiWenyan-0216/fix/smart_home_assistant/项目/data/测试集V6_95条-20候选工具_inference_False_20tools_P4.json
+LiWenyan-0216/fix/smart_home_assistant/项目/data/smart_home_train_dataset_260827_V8_P4.jsonl.jsonl
+
+### 5. 训练脚本和评估脚本
+LiWenyan-0216/fix/smart_home_assistant/项目/0_batch_infer_smart_home_qwen3_5.py
+LiWenyan-0216/fix/smart_home_assistant/项目/sft-qwen3.5-35b-a3b-full-260827-smart_home_V9_P4.sh
+
+### 6. 训练评估配置是怎样的
