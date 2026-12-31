@@ -1,0 +1,50 @@
+论文指标：
+              Bio Earth Econ Psy  Rob Stack Sus  Pony Leet AoPS TheoQ TheoT Avg
+MERIT-Rank-4B 59.1 50.6 35.0 50.7 32.4 34.5 44.8 24.6 28.4 8.7  37.8  33.0 36.6
+
+本地的指标：/opt/nas/s/cloud-llm/lwy/reasonrank/trained_models/lwy_20260514_ZH/Qwen3-4B-Instruct-2507-with_20260509_220344_848_sft-15k_rl_p1p2_multi_perspective_thinks_fixed_lwycheck_260428_v1_ranking_mpt_20260514_154028/0_run_rank_llm_lsh_bright_batch_datas21-reasonrank-2345-100doc_260518_171152_2345测试/Qwen3-4B-Instruct-2507-with_20260509_220344_848_sft-15k_rl_p1p2_multi_perspective_thinks_fixed_lwycheck_260428_v1_ranking_mpt_20260514_154028-1050-100doc/log/log_bright.log
+Models	
+Qwen3-4B-Instruct-2507-with_20260509_220344_848_sft-15k_rl_p1p2_multi_perspective_thinks_fixed_lwycheck_260428_v1_ranking_mpt_20260514_154028-1050-100doc
+Econ	Earth	Rob	    Bio	    Psy	    Stack	Sus	    Leet	Pony	AoPS	TheoQ	TheoT	Avg
+34.99	50.55	32.42	59.13	50.69	34.46	44.82	28.36	24.6	8.65	37.75	33.03	36.62083333
+
+模型位置：/opt/nas/s/cloud-llm/lwy/reasonrank/trained_models/lwy_20260514_ZH/Qwen3-4B-Instruct-2507-with_20260509_220344_848_sft-15k_rl_p1p2_multi_perspective_thinks_fixed_lwycheck_260428_v1_ranking_mpt_20260514_154028
+评估脚本：/opt/nas/p/liwenyan/0_ReasonRank/RensonRank/0_run_rank_llm_lsh_bright_batch_datas21-reasonrank-2345-100doc.sh
+模型RL的脚本：/opt/nas/p/liwenyan/0_ReasonRank/RensonRank/verl/0_train_grpo_lwy_qw3_4B_15k_p1p2_multi_perspective_thinks_rl_with_20260510_183858_sft_v1.sh
+RL的基模为：/opt/nas/s/cloud-llm/lwy/reasonrank/trained_models/lwy_20260509_ZH/Qwen3-4B-Instruct-2507-6k_multi_perspective_thinks_sft_5epoch_withthink_20260509_220344/model/checkpoint-848
+
+RL的数据：
+train_files=/opt/nas/p/liwenyan/0_ReasonRank/data/260428/train_merged_15k_rl_p1p2_multi_perspective_thinks_fixed_lwycheck_260428_v1_ranking_mpt.parquet
+val_files=/opt/nas/p/liwenyan/0_ReasonRank/data/260428/val_p1p2_multi_perspective_thinks_rl_fixed_260417_lwycheck0428_v1_ranking_mpt.parquet
+
+SFT脚本：/opt/nas/p/liwenyan/0_ReasonRank/RensonRank/LLaMA-Factory/0_run_train_lwy_qw3_4B_6k_multi_perspective_thinks_sft_5epoch.sh
+SFT数据：reasonrank_sft_multi_perspective_thinks_260413.json
+SFT基模：/opt/nas/p/liwenyan/model/Qwen3-4B-Instruct-2507
+SFT评估：/opt/nas/p/liwenyan/0_ReasonRank/RensonRank/0_run_rank_llm_lsh_bright_batch_datas17-4B-67-100doc.sh
+
+Qwen3-4B-Instruct-2507-withthink (测试时间：2605113)	/opt/nas/s/cloud-llm/lwy/reasonrank/trained_models/lwy_20260509_ZH/Qwen3-4B-Instruct-2507-6k_multi_perspective_thinks_sft_5epoch_withthink_20260509_220344/model/												
+Qwen3-4B-Instruct-2507-6k_multi_perspective_thinks_sft_5epoch_withthink_20260509_220344-212-20doc	32.3	42.53	26.43	46.83	45.01	30.76	34.61	28.39	20.16	7.3	33.82	37.98	32.17666667
+Qwen3-4B-Instruct-2507-6k_multi_perspective_thinks_sft_5epoch_withthink_20260509_220344-424-20doc	32.61	40.79	25.7	48.44	43.69	32.4	32.77	28.45	19.47	6.97	33.57	39.24	32.00833333
+Qwen3-4B-Instruct-2507-6k_multi_perspective_thinks_sft_5epoch_withthink_20260509_220344-636-20doc	31.43	41.2	24.1	45.04	41.94	30.27	34.32	27.86	19.66	6.99	34.2	40.25	31.43833333
+Qwen3-4B-Instruct-2507-6k_multi_perspective_thinks_sft_5epoch_withthink_20260509_220344-848-20doc	31.22	44.42	27.41	46.38	43.13	31.18	35.84	27.69	19.82	8.44	34.69	38.51	32.39416667
+Qwen3-4B-Instruct-2507-6k_multi_perspective_thinks_sft_5epoch_withthink_20260509_220344-1060-20doc	30.41	43.14	24.87	50.79	44.68	31.46	37.23	28.33	20.28	7.34	35.96	38.66	32.7625
+Qwen3-4B-Instruct-2507-6k_multi_perspective_thinks_sft_5epoch_withthink_20260509_220344-212-100doc	27.22	42.9	22.8	50.73	45.87	28.93	38.11	28	19.87	6.9	34.96	39.73	32.16833333
+Qwen3-4B-Instruct-2507-6k_multi_perspective_thinks_sft_5epoch_withthink_20260509_220344-424-100doc	30.97	41.58	25.76	50.96	47.26	31.73	35.78	29.17	20.35	7.6	36.2	40.64	33.16666667
+Qwen3-4B-Instruct-2507-6k_multi_perspective_thinks_sft_5epoch_withthink_20260509_220344-636-100doc	30.91	46.71	28.09	52.48	46.23	31.13	39.54	27.13	20.67	6.8	37.26	43.16	34.17583333
+Qwen3-4B-Instruct-2507-6k_multi_perspective_thinks_sft_5epoch_withthink_20260509_220344-848-100doc	33.02	44.12	28.1	51.88	46.13	30.98	42.44	29.2	19.9	8.41	39.52	42.03	34.64416667
+Qwen3-4B-Instruct-2507-6k_multi_perspective_thinks_sft_5epoch_withthink_20260509_220344-1060-100doc	31.79	44.32	29.93	51.76	47.05	29.78	41.64	28.58	21.12	8.34	38.75	41.92	34.58166667
+Qwen3-4B-Instruct-2507-withthink-1.5wRL (测试时间：2605118) (测试时间：260519) (测试时间：260520)	/opt/nas/s/cloud-llm/lwy/reasonrank/trained_models/lwy_20260514_ZH/Qwen3-4B-Instruct-2507-with_20260509_220344_848_sft-15k_rl_p1p2_multi_perspective_thinks_fixed_lwycheck_260428_v1_ranking_mpt_20260514_154028/model												
+Qwen3-4B-Instruct-2507-with_20260509_220344_848_sft-15k_rl_p1p2_multi_perspective_thinks_fixed_lwycheck_260428_v1_ranking_mpt_20260514_154028-150-100doc	31.51	46.61	25.57	49.16	42.92	32.27	34.36	29.18	19.83	7.46	37.88	34.94	32.64083333
+Qwen3-4B-Instruct-2507-with_20260509_220344_848_sft-15k_rl_p1p2_multi_perspective_thinks_fixed_lwycheck_260428_v1_ranking_mpt_20260514_154028-300-100doc	33.33	48.02	25.39	52.21	46.83	32.01	37.64	29.26	20.84	6.86	38.2	33.31	33.65833333
+Qwen3-4B-Instruct-2507-with_20260509_220344_848_sft-15k_rl_p1p2_multi_perspective_thinks_fixed_lwycheck_260428_v1_ranking_mpt_20260514_154028-450-100doc	33.88	46.8	26.7	53.65	49.84	33.31	39.15	32.06	20.02	6.98	36.5	30.86	34.14583333
+Qwen3-4B-Instruct-2507-with_20260509_220344_848_sft-15k_rl_p1p2_multi_perspective_thinks_fixed_lwycheck_260428_v1_ranking_mpt_20260514_154028-600-100doc	35.82	46.14	26.96	54.42	49.36	32.74	38.26	29.14	20.21	8.35	37.54	35.56	34.54166667
+Qwen3-4B-Instruct-2507-with_20260509_220344_848_sft-15k_rl_p1p2_multi_perspective_thinks_fixed_lwycheck_260428_v1_ranking_mpt_20260514_154028-750-100doc	35.38	47.73	28.99	56.3	49.79	30.29	40.96	28.72	19.73	7.59	35.48	31.77	34.39416667
+Qwen3-4B-Instruct-2507-with_20260509_220344_848_sft-15k_rl_p1p2_multi_perspective_thinks_fixed_lwycheck_260428_v1_ranking_mpt_20260514_154028-900-100doc	33.81	49.7	32.44	56.05	52.98	31.97	44.96	27.53	23.12	8.29	36.12	36.99	36.16333333
+Qwen3-4B-Instruct-2507-with_20260509_220344_848_sft-15k_rl_p1p2_multi_perspective_thinks_fixed_lwycheck_260428_v1_ranking_mpt_20260514_154028-1050-100doc	34.99	50.55	32.42	59.13	50.69	34.46	44.82	28.36	24.6	8.65	37.75	33.03	36.62083333
+Qwen3-4B-Instruct-2507-with_20260509_220344_848_sft-15k_rl_p1p2_multi_perspective_thinks_fixed_lwycheck_260428_v1_ranking_mpt_20260514_154028-1200-100doc	35.26	50.62	32.26	60.57	49.76	33.25	43.78	27.28	23.02	8.66	36.92	34.87	36.35416667
+Qwen3-4B-Instruct-2507-with_20260509_220344_848_sft-15k_rl_p1p2_multi_perspective_thinks_fixed_lwycheck_260428_v1_ranking_mpt_20260514_154028-1350-100doc	34.41	50.89	33.11	61.18	51.99	30.93	42.8	23.66	23.99	7.5	36.59	34.4	35.95416667
+Qwen3-4B-Instruct-2507-with_20260509_220344_848_sft-15k_rl_p1p2_multi_perspective_thinks_fixed_lwycheck_260428_v1_ranking_mpt_20260514_154028-1500-100doc	36.15	51.06	31.26	60.35	50.76	32.91	44.42	24.65	26.74	8.7	36.98	31.63	36.30083333
+Qwen3-4B-Instruct-2507-with_20260509_220344_848_sft-15k_rl_p1p2_multi_perspective_thinks_fixed_lwycheck_260428_v1_ranking_mpt_20260514_154028-1650-100doc	34.62	48.39	31.89	58.45	50.32	31.36	45.81	23.9	21.33	8.18	36.43	30.48	35.09666667
+Qwen3-4B-Instruct-2507-with_20260509_220344_848_sft-15k_rl_p1p2_multi_perspective_thinks_fixed_lwycheck_260428_v1_ranking_mpt_20260514_154028-1800-100doc	34.45	47.94	29.02	58.71	46.65	30.33	47.11	20.9	26.46	7.98	35.74	28.97	34.52166667
+Qwen3-4B-Instruct-2507-with_20260509_220344_848_sft-15k_rl_p1p2_multi_perspective_thinks_fixed_lwycheck_260428_v1_ranking_mpt_20260514_154028-1950-100doc	34.11	49.55	32.17	59.37	50.79	30.57	47.98	21.82	30.15	6.99	36.89	28.7	35.7575
+Qwen3-4B-Instruct-2507-with_20260509_220344_848_sft-15k_rl_p1p2_multi_perspective_thinks_fixed_lwycheck_260428_v1_ranking_mpt_20260514_154028-2250-100doc	34.99	49.3	32.95	59.95	50.9	30.74	45.85	23.39	23.17	8.75	37.96	41.48	36.61916667
