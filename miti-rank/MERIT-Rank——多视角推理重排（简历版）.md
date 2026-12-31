@@ -34,4 +34,39 @@ https://arxiv.org/abs/2609.20131
 3. **发表**：论文第三作者，实验（数据合成、SFT、GRPO、评测、消融）均由本人完成，发表于 arXiv（2609.20131）。
 
 
-MTRS:多推理轨迹空间
+LiWenyan-0216/fix/miti-rank/项目/data/reasonrank_sft-data.json 是 reasonrank的原始数据，输出是 <think></think> <answer></answer>，6778条
+
+LiWenyan-0216/fix/miti-rank/项目/data/reasonrank_sft_train_混淆20负例_260309_V1.jsonl 这个是将 reasonrank 的输出结构套用到我们的业务上 61715 条
+
+LiWenyan-0216/fix/miti-rank/项目/data/reasonrank_sft_train_混淆20负例_260309_sys_V1.jsonl
+LiWenyan-0216/fix/miti-rank/项目/data/reasonrank_sft_train_混淆20负例_260309_V1.jsonl 区别就是 提示词有一点点不一样
+
+
+LiWenyan-0216/fix/miti-rank/项目/data/training_data_all_trans_multi_thinks_sft_260324.jsonl 扩展出了 多个推理轨迹但是这个推理轨迹是给到模型输入，而不是模型输出，而且输出中think只输出OK,相当于模型输出不输出think，这个是中间摸索阶段的模式最后没有采用这种模式，另一个轨迹是豆包生成的，13549 条
+
+LiWenyan-0216/fix/miti-rank/项目/data/training_data_all_trans_multi_thinks_sft_260325.json 和training_data_all_trans_multi_thinks_sft_260324.jsonl 结构一致，区别就是轨迹不同，13549 条
+
+LiWenyan-0216/fix/miti-rank/项目/data/training_data_all_13k_sft_260325.json 格式和 reasonrank_sft-data.json 一样，输出是 <think></think> <answer></answer>，是想把 rl 的数据也先sft一遍，13549 条
+
+LiWenyan-0216/fix/miti-rank/项目/data/reasonrank_sft-data_p1_DeepSeek_V3_final.json
+LiWenyan-0216/fix/miti-rank/项目/data/reasonrank_sft-data_p2_DeepSeek_V3_final.json ，分别按照两种思维方式生的思维链，单推理轨迹，6778 条
+
+LiWenyan-0216/fix/miti-rank/项目/data/reasonrank_sft-data_multi_thinks_sft_260401.json 结合DS的p1p2生成的多推理轨迹输入进模型，6778 条
+
+
+LiWenyan-0216/fix/miti-rank/项目/data/reasonrank_sft-data_7B_8B_DS_multi_thinks_sft_260401.json  多视角轨迹是 7B 8B 生成的，6778 条
+
+2715+6778=9493-20(放到rl的val了是不是)
+
+LiWenyan-0216/fix/miti-rank/项目/data/train_tfrank_p1p2_multi_thinks_sft_260407.json p1p2提示词 输入多轨迹，9473 条，6k+3k 另外3k是从tfrank抽取的就是那个 msmarco
+
+
+LiWenyan-0216/fix/miti-rank/项目/data/reasonrank_sft_data_multi_thinks_final_think_DS_260410_sft.json 输入多视角但是输出有think了 ，6778 条
+
+LiWenyan-0216/fix/miti-rank/项目/data/reasonrank_tfrank_multi_thinks_final_think_DS_260410_sft.json 输入多视角但是输出有think了 ，9473 条
+
+
+LiWenyan-0216/fix/miti-rank/项目/data/reasonrank_sft_multi_perspective_thinks_260413.json 最终多视角输出，6778 条
+
+
+LiWenyan-0216/fix/miti-rank/项目/data/reasonrank_tfrank_sft_multi_perspective_thinks_260413.json 最终多视角输出，9473 条
